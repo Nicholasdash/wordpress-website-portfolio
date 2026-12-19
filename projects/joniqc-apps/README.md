@@ -17,9 +17,9 @@ The platform serves as a central online destination for presenting web-based pro
 
 <table>
   <tr>
-    <td><img src="screenshots/globalmabati(1).png" width="300"></td>
-    <td><img src="screenshots/globalmabati(2).png" width="300"></td>
-    <td><img src="screenshots/globalmabati(3).png" width="300"></td>
+    <td><img src="screenshots/apps(1).png" width="300"></td>
+    <td><img src="screenshots/apps(2).png" width="300"></td>
+    <td><img src="screenshots/apps(3).png" width="300"></td>
   </tr>
 </table>
 
