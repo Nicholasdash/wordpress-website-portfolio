@@ -38,7 +38,7 @@ A professional business website developed to establish an online presence and pr
 
 <table>
   <tr>
-    <td><img src="projects/apostles-of-jesus-seminary/screenshots/apostles(2).png" alt=""Apostles of Jesus Seminary website preview" width="100%"></td>
+    <td><img src="projects/apostles-of-jesus-seminary/screenshots/apostles(3).png" alt=""Apostles of Jesus Seminary website preview" width="100%"></td>
     <td><img src="projects/tarua-mabati/screenshots/tarua(1).png" alt="Tarua Mabati website preview" width="100%"></td>
     <td><img src="projects/global-mobile-agencies/screenshots/globalmabati(3).png" alt="Global Mobile Agencies website preview" width="100%"></td>
   </tr>
