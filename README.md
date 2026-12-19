@@ -32,9 +32,9 @@ Below are selected projects from our development portfolio.
 
 A professional business website developed to establish an online presence and provide an accessible digital point of reference.
 
-**Live Website:** [https://jemaki.com/](https://jemaki.com/)
+**Live Website:** [https://ajseminary.com/](https://ajseminary.com/)
 
-**Project Details:** [View Jemaki Project](projects/jemaki/README.md)
+**Project Details:** [View Apostles of Jesus Seminary Project](projects/apostles-of-jesus-seminary/README.md)
 
 <table>
   <tr>
