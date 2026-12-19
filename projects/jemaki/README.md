@@ -11,8 +11,11 @@
 
 ## Project Overview
 
-The Jemaki website project focuses on establishing a professional online presence for the business through a dedicated digital platform.
-The website provides an online point of reference for the business and its audience.
+The Jemaki website project focuses on establishing a professional online presence for the business through a dedicated digital platform. The website provides an online point of reference for the business and its audience.
+
+## Website Preview
+
+![Jemaki Website Homepage](screenshots/jemaki(1).png)
 
 ## Development Scope
 
