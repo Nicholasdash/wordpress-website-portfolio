@@ -56,5 +56,6 @@ Key development areas include:
 **Apps Joniqc Computers**
 
 Website Development | ERP Solutions | Web Applications
+
 **Official Website:** https://apps.joniqccomputers.co.ke/
 
