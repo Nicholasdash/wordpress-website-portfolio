@@ -10,6 +10,16 @@
 Apostles of Jesus Seminary is an educational institution website developed to establish and strengthen the institution's online presence.
 The website provides an online platform through which visitors can learn about the institution, explore its information and access relevant institutional resources.
 
+## Website Preview
+
+<table>
+  <tr>
+    <td><img src="screenshots/jemaki%20(1).png" width="300"></td>
+    <td><img src="screenshots/jemaki%20(2).png" width="300"></td>
+    <td><img src="screenshots/jemaki%20(3).png" width="300"></td>
+  </tr>
+</table>
+
 ## Development Scope
 
 The project involved website design, development and implementation using WordPress.
