@@ -13,6 +13,16 @@
 Tosheka Products' website was developed to establish a professional online presence for the business and provide a digital platform for showcasing its products, brand information and business offerings.
 The website provides visitors and potential customers with an online destination to discover the company and explore its product range.
 
+## Website Preview
+
+<table>
+  <tr>
+    <td><img src="screenshots/tosheka(1).png" width="300"></td>
+    <td><img src="screenshots/tosheka(2).png" width="300"></td>
+    <td><img src="screenshots/tosheka(3).png" width="300"></td>
+  </tr>
+</table>
+
 ## Development Scope
 
 The project involved the design, development and implementation of a business website using WordPress.
