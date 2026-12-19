@@ -13,6 +13,16 @@
 Global Mobile Agencies' website was developed to establish a professional digital presence for the business and provide visitors with an accessible platform to explore its business information, products and services.
 The website provides an online channel for presenting the organisation and connecting with its audience.
 
+## Website Preview
+
+<table>
+  <tr>
+    <td><img src="screenshots/apostles(1).png" width="300"></td>
+    <td><img src="screenshots/apostles(2).png" width="300"></td>
+    <td><img src="screenshots/apostles(3).png" width="300"></td>
+  </tr>
+</table>
+
 ## Development Scope
 
 The project involved the design, development and implementation of a business website using WordPress.
