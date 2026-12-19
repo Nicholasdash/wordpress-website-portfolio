@@ -18,9 +18,9 @@ The platform provides an online point of reference for health-related informatio
 
 <table>
   <tr>
-    <td><img src="screenshots/tosheka(1).png" width="300"></td>
-    <td><img src="screenshots/tosheka(2).png" width="300"></td>
-    <td><img src="screenshots/tosheka(3).png" width="300"></td>
+    <td><img src="screenshots/healthtos(1).png" width="300"></td>
+    <td><img src="screenshots/healthtos(2).png" width="300"></td>
+    <td><img src="screenshots/healthtos(3).png" width="300"></td>
   </tr>
 </table>
 
