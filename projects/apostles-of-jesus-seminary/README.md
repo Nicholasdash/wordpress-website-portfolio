@@ -14,9 +14,9 @@ The website provides an online platform through which visitors can learn about t
 
 <table>
   <tr>
-    <td><img src="screenshots/jemaki%20(1).png" width="300"></td>
-    <td><img src="screenshots/jemaki%20(2).png" width="300"></td>
-    <td><img src="screenshots/jemaki%20(3).png" width="300"></td>
+    <td><img src="screenshots/apostles(1).png" width="300"></td>
+    <td><img src="screenshots/apostles(2).png" width="300"></td>
+    <td><img src="screenshots/apostles(3).png" width="300"></td>
   </tr>
 </table>
 
