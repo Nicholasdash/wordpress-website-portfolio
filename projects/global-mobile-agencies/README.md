@@ -17,9 +17,9 @@ The website provides an online channel for presenting the organisation and conne
 
 <table>
   <tr>
-    <td><img src="screenshots/apostles(1).png" width="300"></td>
-    <td><img src="screenshots/apostles(2).png" width="300"></td>
-    <td><img src="screenshots/apostles(3).png" width="300"></td>
+    <td><img src="screenshots/globalmabati(1).png" width="300"></td>
+    <td><img src="screenshots/globalmabati(2).png" width="300"></td>
+    <td><img src="screenshots/globalmabati(3).png" width="300"></td>
   </tr>
 </table>
 
