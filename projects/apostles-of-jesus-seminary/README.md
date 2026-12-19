@@ -51,5 +51,7 @@ https://ajseminary.com/
 ---
 
 **Developed by Apps Joniqc Computers**  
+
 Website Development | Web Solutions
+
 Official Website: https://app.joniqccomputers.co.ke/
