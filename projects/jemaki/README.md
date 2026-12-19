@@ -15,6 +15,17 @@ The Jemaki website project focuses on establishing a professional online presenc
 
 ## Website Preview
 
+## Website Preview
+
+<table>
+  <tr>
+    <td><img src="screenshots/jemaki%20(1).png" width="300"></td>
+    <td><img src="screenshots/jemaki%20(2).png" width="300"></td>
+    <td><img src="screenshots/jemaki%20(3).png" width="300"></td>
+  </tr>
+</table>
+
+
 ### Homepage
 ![Jemaki Homepage](screenshots/jemaki%20(1).png)
 
