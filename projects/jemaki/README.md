@@ -15,7 +15,14 @@ The Jemaki website project focuses on establishing a professional online presenc
 
 ## Website Preview
 
-![Jemaki Website Homepage](screenshots/jemaki(1).png)
+### Homepage
+![Jemaki Homepage](screenshots/jemaki%20(1).png)
+
+### Website Page 2
+![Jemaki Page 2](screenshots/jemaki%20(2).png)
+
+### Website Page 3
+![Jemaki Page 3](screenshots/jemaki%20(3).png)
 
 ## Development Scope
 
