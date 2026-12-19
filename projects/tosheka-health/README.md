@@ -14,6 +14,16 @@
 The Tosheka Health platform project focuses on establishing an online presence for Tosheka Products through a dedicated health-related digital platform.
 The platform provides an online point of reference for health-related information and services.
 
+## Website Preview
+
+<table>
+  <tr>
+    <td><img src="screenshots/tosheka(1).png" width="300"></td>
+    <td><img src="screenshots/tosheka(2).png" width="300"></td>
+    <td><img src="screenshots/tosheka(3).png" width="300"></td>
+  </tr>
+</table>
+
 ## Development Scope
 
 The project was developed with attention to:
