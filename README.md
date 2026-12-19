@@ -38,9 +38,9 @@ A professional business website developed to establish an online presence and pr
 
 <table>
   <tr>
-    <td><img src="projects/jemaki/screenshots/jemaki%20(1).png" alt="Jemaki website preview 1" width="100%"></td>
-    <td><img src="projects/jemaki/screenshots/jemaki%20(2).png" alt="Jemaki website preview 2" width="100%"></td>
-    <td><img src="projects/jemaki/screenshots/jemaki%20(3).png" alt="Jemaki website preview 3" width="100%"></td>
+    <td><img src="projects/jemaki/screenshots/apostles(2)(1).png" alt="Jemaki website preview 1" width="100%"></td>
+    <td><img src="projects/jemaki/screenshots/tarua(1).png" alt="Jemaki website preview 2" width="100%"></td>
+    <td><img src="projects/jemaki/screenshots/globalmabati(3).png" alt="Jemaki website preview 3" width="100%"></td>
   </tr>
 </table>
 
