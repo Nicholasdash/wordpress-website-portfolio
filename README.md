@@ -54,9 +54,9 @@ The following projects showcase our website development and application developm
 
 | Project | Live Website | Project Details |
 |---|---|---|
-| Global Mobile Agencies | [Visit Website](https://globalmobileagencies.co.ke/) | [View Project](projects/global-mobile-agencies/README.md) |
-| Jemaki | [Visit Website](https://jemaki.com/) | [View Project](projects/jemaki/README.md) |
 | Radio Guard SACCO | [Visit Website](https://radioguardsacco.co.ke/) | [View Project](projects/radio-guard-sacco/README.md) |
+| Jemaki | [Visit Website](https://jemaki.com/) | [View Project](projects/jemaki/README.md) |
+| Global Mabati | [Visit Website](https://globalmabati.co.ke/) | [View Project](projects/global-mabati/README.md) |
 | Wiper Window Tinting | [Visit Website](https://wiperwindowtinting.co.ke/) | [View Project](projects/wiper-window-tinting/README.md) |
 
 ### 2. Education & Institutional Websites
