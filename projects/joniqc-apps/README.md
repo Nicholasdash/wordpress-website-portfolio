@@ -13,6 +13,16 @@
 Joniqc Apps is a web-based applications platform developed to showcase digital solutions and software applications developed by Apps Joniqc Computers.
 The platform serves as a central online destination for presenting web-based products, applications and technology solutions.
 
+## Website Preview
+
+<table>
+  <tr>
+    <td><img src="screenshots/globalmabati(1).png" width="300"></td>
+    <td><img src="screenshots/globalmabati(2).png" width="300"></td>
+    <td><img src="screenshots/globalmabati(3).png" width="300"></td>
+  </tr>
+</table>
+
 ## Development Scope
 
 The project involved the development and implementation of a dedicated web applications platform.
