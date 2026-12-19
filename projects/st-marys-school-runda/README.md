@@ -13,6 +13,16 @@
 St Mary's School Runda's website was developed to establish a professional online presence for the school and provide a digital platform for communicating its educational identity, activities and institutional information.
 The website enables parents, prospective students and other visitors to learn about the school, explore its information and access relevant updates.
 
+## Website Preview
+
+<table>
+  <tr>
+    <td><img src="screenshots/marys(1).png" width="300"></td>
+    <td><img src="screenshots/marys(2).png" width="300"></td>
+    <td><img src="screenshots/marys(3).png" width="300"></td>
+  </tr>
+</table>
+
 ## Development Scope
 
 The project involved the design, development and implementation of a responsive school website using WordPress.
