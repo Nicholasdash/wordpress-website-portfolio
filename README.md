@@ -26,7 +26,7 @@ We provide digital solutions designed to help businesses, institutions and organ
 
 Below are selected projects from our development portfolio.
 
-### Jemaki
+### Apostles
 
 **Business Website**
 
